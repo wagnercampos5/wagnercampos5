@@ -1,7 +1,5 @@
 # Opa, que bom que passou por aqui! :laughing:
 
-
-
 Sou Estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor **Full Stack** em formação contínua, focado na prática diária de código, construção de aplicações web funcionais e integração com Inteligência Artificial.
 
 ---
@@ -32,12 +30,24 @@ Sou Estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor **Fu
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="165px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnercampos5&theme=tokyonight"/>
-  <img height="165px" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wagnercampos5&theme=tokyonight"/>
-</div>
-<div align="center">
-  <img height="165px" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wagnercampos5&theme=tokyonight&utcOffset=-4"/>
-  <img height="165px" src="https://streak-stats.demolab.com?user=wagnercampos5&theme=tokyonight"/>
+  <table width="100%" border="3" cellspacing="4" cellpadding="6">
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wagnercampos5&theme=tokyonight" width="100%" alt="GitHub Stats" />
+      </td>
+      <td align="center" width="50%">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wagnercampos5&theme=tokyonight" width="100%" alt="Top Languages" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wagnercampos5&theme=tokyonight&utcOffset=-4" width="100%" alt="Commits por hora" />
+      </td>
+      <td align="center" width="50%">
+        <img src="https://streak-stats.demolab.com?user=wagnercampos5&theme=tokyonight" width="100%" alt="GitHub Streak" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
